@@ -1,0 +1,5 @@
+{% comment %}Responsive headshot. Usage: {% include photo.html name="sarah-daily-portrait" alt="..." class="..." eager=true %}{% endcomment %}
+<picture class="photo {{ include.class }}">
+  <source type="image/webp" srcset="{{ '/assets/img/sarah/' | append: include.name | append: '-640.webp' | relative_url }} 640w, {{ '/assets/img/sarah/' | append: include.name | append: '-1200.webp' | relative_url }} 1200w" sizes="(max-width: 820px) 90vw, 460px">
+  <img src="{{ '/assets/img/sarah/' | append: include.name | append: '-640.jpg' | relative_url }}" srcset="{{ '/assets/img/sarah/' | append: include.name | append: '-640.jpg' | relative_url }} 640w, {{ '/assets/img/sarah/' | append: include.name | append: '-1200.jpg' | relative_url }} 1200w" sizes="(max-width: 820px) 90vw, 460px" width="640" height="800" alt="{{ include.alt }}"{% unless include.eager %} loading="lazy"{% endunless %}>
+</picture>

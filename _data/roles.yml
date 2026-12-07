@@ -1,0 +1,19 @@
+# The "What I'm doing now" cards on the home page and About page.
+# Add, remove or reorder entries here; every page that lists them updates.
+- title: Revenue operations consultant
+  org: Independent
+  text: >-
+    I design and run HubSpot and go-to-market systems for B2B teams, as an
+    independent consultant to HubSpot partner agencies and through my own
+    engagements, covering RevOps and project and business operations.
+  link: /services
+  link_text: How I consult
+
+- title: Co-founder and advisor
+  org: WhyUser
+  text: >-
+    WhyUser finds the buyer questions a company's website doesn't answer,
+    drafts answers from the company's own facts, and tests them on simulated
+    buyers before they go live.
+  link: https://whyuser.com
+  link_text: Visit whyuser.com

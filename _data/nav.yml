@@ -1,0 +1,22 @@
+# Main navigation. Edit this list to change the menu on every page.
+- title: About
+  url: /about
+- title: Consulting
+  url: /services
+  children:
+    - title: Overview
+      url: /services
+    - title: RevOps Advisory
+      url: /revops-advisory
+    - title: RevOps Check-Up
+      url: /revops-check-up
+    - title: Project Consult
+      url: /project-consult
+    - title: RevOps-as-a-Service
+      url: /revops-as-a-service
+    - title: Industries
+      url: /services#industries
+    - title: Case studies
+      url: /case-studies
+- title: Contact
+  url: /contact

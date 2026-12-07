@@ -1,0 +1,35 @@
+# Client logos shown on the home page. Logos come from each company's own website.
+# If a logo file is missing, the name is shown as text instead.
+- name: Meltano
+  logo: /assets/img/clients/meltano.svg
+  industry: devtools
+- name: Honeycomb
+  logo: /assets/img/clients/honeycomb.svg
+  industry: devtools
+- name: Code Intelligence
+  logo: /assets/img/clients/code-intelligence.svg
+  industry: security
+- name: Mobot
+  logo: /assets/img/clients/mobot.svg
+  industry: devtools
+- name: Beyond Identity
+  logo: /assets/img/clients/beyond-identity.svg
+  industry: security
+- name: Macrometa
+  logo: /assets/img/clients/macrometa.svg
+  industry: devtools
+- name: Light
+  logo: /assets/img/clients/light.svg
+  industry: enterprise
+- name: Abstract Group
+  logo: /assets/img/clients/abstract-group.svg
+  industry: services
+- name: StackOne
+  logo: /assets/img/clients/stackone.svg
+  industry: devtools
+- name: Neptune Software
+  logo: /assets/img/clients/neptune-software.svg
+  industry: enterprise
+- name: Sodot
+  logo: /assets/img/clients/sodot.svg
+  industry: security

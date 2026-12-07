@@ -1,0 +1,33 @@
+title: Sarah Daily
+description: >-
+  Sarah Daily is a revenue operations consultant and co-founder of WhyUser who
+  builds the systems, processes and teams that help companies grow.
+url: "https://sarahddaily.com"
+baseurl: ""
+lang: en
+
+
+# HubSpot is the CRM. These IDs come from the existing HubSpot account.
+hubspot:
+  portal_id: "22163015"
+  region: "na1"
+  contact_form_id: "f61ea663-9860-4f5c-9dc2-3b933d2a6f6d"
+  meetings_url: "https://meetings.hubspot.com/sdaily"
+
+# Google Tag Manager container used on the old site. Leave blank to turn off.
+gtm_id: "GTM-NCF4WGDN"
+
+social:
+  linkedin: "https://www.linkedin.com/in/sarahdaily/"
+  github: "https://github.com/sarahddaily"
+  email: "sarahddaily@gmail.com"
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+plugins:
+  - jekyll-sitemap

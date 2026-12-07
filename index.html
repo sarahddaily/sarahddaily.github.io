@@ -1,0 +1,120 @@
+---
+layout: default
+title: Home
+description: >-
+  Sarah Daily is a revenue operations consultant and co-founder of WhyUser.
+  13+ years across marketing, operations and go-to-market.
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+    <p class="eyebrow">Sarah Daily</p>
+    <h1>Operator, consultant and founder.</h1>
+    <p class="lede">
+      I build the systems that help go-to-market teams grow. Today that means
+      revenue operations consulting and co-founding WhyUser. Before that: 13+ years across digital marketing, project
+      management and operations, most of it remote.
+    </p>
+    <div class="button-row">
+      <a class="button" href="#now">What I'm working on</a>
+      <a class="button ghost" href="{{ '/about' | relative_url }}">More about me</a>
+    </div>
+    </div>
+    {% include photo.html name="sarah-daily-portrait" alt="Sarah Daily smiling in a navy blazer" class="hero-photo" eager=true %}
+  </div>
+</section>
+
+<section class="section section-alt" id="now">
+  <div class="container">
+    <h2>What I'm working on now</h2>
+    <div class="grid-2">
+      {% for r in site.data.roles %}
+      <article class="card role">
+        <p class="eyebrow">{{ r.org }}</p>
+        <h3>{{ r.title }}</h3>
+        <p>{{ r.text }}</p>
+        {% if r.link %}<a class="more" href="{{ r.link | relative_url }}">{{ r.link_text }} →</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid-2 split">
+      <div>
+        <h2>Background</h2>
+        <p>
+          I've spent my career where marketing, sales and customer success meet
+          the tools that run them. I spent three years inside SaaS startups
+          establishing operational practices at scale, and since July 2022 I've
+          worked with B2B teams as a revenue operations consultant.
+        </p>
+        <p>
+          My work centers on HubSpot and the go-to-market stack around it:
+          lifecycle design, lead scoring, reporting people trust, and the
+          documentation and enablement that make change stick.
+        </p>
+        <a class="more" href="{{ '/about' | relative_url }}">Read the full story →</a>
+      </div>
+      <div class="card">
+        <h3>Teams I've worked with</h3>
+        <ul class="client-logos">
+          {% for c in site.data.clients %}
+          {% assign logo_file = site.static_files | where: "path", c.logo | first %}
+          <li>{% if logo_file %}<img src="{{ c.logo | relative_url }}" alt="{{ c.name }}" loading="lazy">{% else %}<span>{{ c.name }}</span>{% endif %}</li>
+          {% endfor %}
+        </ul>
+        <p><a class="more-link" href="{{ '/services#industries' | relative_url }}">Industries I've worked in →</a></p>
+        <h3>HubSpot certifications</h3>
+        <ul class="plain-list">
+          <li><a href="https://app.hubspot.com/academy/achievements/q27xgjl8/en/1/sarah-daily/revenue-operations">Revenue Operations</a></li>
+          <li><a href="https://app.hubspot.com/academy/achievements/xk12rqp3/en/1/sarah-daily/hubspot-sales-hub-software">Sales Hub Software</a></li>
+          <li><a href="https://app.hubspot.com/academy/achievements/nc20cgz9/en/1/sarah-daily/hubspot-marketing-hub-software">Marketing Hub Software</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2>Selected work</h2>
+    <div class="grid-3">
+      {% for c in site.data.case_studies %}
+      <article class="card">
+        <p class="eyebrow">Case study</p>
+        <h3><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3>
+        <p>{{ c.summary }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>What colleagues say</h2>
+    <div class="quotes">
+      {% for t in site.data.testimonials %}
+      <figure class="quote card">
+        <blockquote>{{ t.quote }}</blockquote>
+        <figcaption>{{ t.name }}<span>{{ t.role }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="more-link"><a class="more" href="https://www.linkedin.com/in/sarahdaily/details/recommendations/">Read more recommendations on LinkedIn →</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow center">
+    <h2>Say hello</h2>
+    <p>Questions about RevOps, WhyUser, or something else entirely? I'd like to hear from you.</p>
+    <div class="button-row center">
+      <a class="button" href="{{ '/contact' | relative_url }}">Get in touch</a>
+      <a class="button ghost" href="{{ site.social.linkedin }}">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
