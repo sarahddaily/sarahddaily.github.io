@@ -1,0 +1,27 @@
+---
+layout: default
+title: Case Studies
+description: Case studies of B2B SaaS companies that partnered with Sarah Daily to build scalable RevOps systems, optimize HubSpot, and accelerate their launch.
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <p class="eyebrow">Case studies</p>
+    <h1>Real results, not fluff.</h1>
+    <p class="lede">How B2B SaaS teams partnered with me to operationalize their go-to-market strategy, optimize HubSpot, and scale smarter, from foundational builds to full-stack RevOps transformations.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="grid-3">
+      {% for c in site.data.case_studies %}
+      <article class="card{% if c.featured %} card-featured{% endif %}">
+        <p class="eyebrow">{% if c.featured %}Featured{% else %}Case study{% endif %}</p>
+        <h3><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3>
+        <p>{{ c.summary }}</p>
+        <a class="more" href="{{ c.url | relative_url }}">Read the full story →</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include cta-book.html title="Want results like this?" text="Need to get more from your CRM or GTM strategy? Let's build your RevOps foundation together." %}

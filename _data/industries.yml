@@ -1,0 +1,13 @@
+# Industry groups for the Consulting page. Each client in clients.yml names one of these ids.
+- id: devtools
+  name: Developer tools and data
+  blurb: Platforms that engineers and data teams buy, where the buyer is technical and product-led growth meets sales.
+- id: security
+  name: Security, identity and crypto
+  blurb: Long, trust-heavy sales cycles with security reviews, multiple stakeholders and careful handoffs.
+- id: enterprise
+  name: Finance and enterprise software
+  blurb: ERP, finance and SAP ecosystems, where deals span entities, partners and complex billing.
+- id: services
+  name: Technology services
+  blurb: Consultancies and product studios that sell expertise, where pipeline and delivery have to stay in sync.

@@ -1,0 +1,107 @@
+---
+layout: default
+title: About
+description: >-
+  Sarah Daily: revenue operations consultant, co-founder and advisor at WhyUser,
+  and creator of twoXdaily.
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <p class="eyebrow">About</p>
+    <h1>Hi, I'm Sarah.</h1>
+    <p class="lede">
+      I'm a revenue operations consultant, a startup co-founder, and a creator.
+      The common thread: building systems and communities that help people do
+      their best work.
+    </p>
+  </div>
+</section>
+
+<div class="container narrow prose">
+  {% include photo.html name="sarah-daily-outdoors" alt="Sarah Daily outdoors on a wooded trail" class="float-photo" %}
+  <h2>My story</h2>
+  <p>
+    I bring 13+ years of experience in digital marketing, project management,
+    cross-functional leadership and operations. I spent three years at SaaS
+    startups establishing effective operational practices at scale, and in July
+    2022 I went full-time as a revenue operations consultant, helping small and
+    mid-size businesses build buyer-centric go-to-market practices.
+  </p>
+  <p>
+    I've worked remotely for over ten years, and I'm based in Broken Bow,
+    Oklahoma.
+  </p>
+
+  <h2>What I do today</h2>
+  {% for r in site.data.roles %}
+  <h3>{{ r.title }} · {{ r.org }}</h3>
+  <p>{{ r.text }} {% if r.link %}<a href="{{ r.link | relative_url }}">{{ r.link_text }}</a>{% endif %}</p>
+  {% endfor %}
+
+  <h2>How I work</h2>
+  <p>People come before tech. Tools matter, but they come second to leadership's commitment to alignment, a real change management plan, and clear communication.</p>
+</div>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2>Values</h2>
+    <div class="values">
+      <div class="card">
+        <h3>Customer first</h3>
+        <blockquote>"When the customer comes first, the customer will last." Robert Half</blockquote>
+        <p>Build for the customer. Buyer-centric practices align go-to-market teams around shared goals and help resolve cross-functional challenges.</p>
+      </div>
+      <div class="card">
+        <h3>Integrity</h3>
+        <blockquote>"If you tell the truth, you don't have to remember what you said." Mark Twain</blockquote>
+        <p>Don't cut corners. I make decisions based on the best long-term outcome for the people I work with, even if that means removing myself from the equation.</p>
+      </div>
+      <div class="card">
+        <h3>Accountability</h3>
+        <blockquote>"If you can't stand the heat, you'd better get out of the kitchen." Harry S. Truman</blockquote>
+        <p>Own up. Take responsibility for actions and words, be honest about strengths and weaknesses, and don't assume: ask.</p>
+      </div>
+      <div class="card">
+        <h3>Transparency</h3>
+        <blockquote>"The faintest ink is more powerful than the strongest memory." Chinese proverb</blockquote>
+        <p>Write it down. Documentation keeps teams aligned across time zones and turnover. Make it part of the culture.</p>
+      </div>
+      <div class="card">
+        <h3>Efficiency</h3>
+        <blockquote>"Do not squander time, for that is the stuff life is made out of." Benjamin Franklin</blockquote>
+        <p>Build for the future. Repeatable systems free up time for strategy, and a company-wide lens keeps changes efficient for everyone.</p>
+      </div>
+      <div class="card">
+        <h3>Collaboration</h3>
+        <blockquote>"One finger cannot lift a pebble." Hopi proverb</blockquote>
+        <p>Be human. Be kind. Business is about people and relationships, and good collaboration happens when all the other values are applied.</p>
+      </div>
+      <div class="card">
+        <h3>Iteration</h3>
+        <blockquote>"How do you eat an elephant? One bite at a time." Desmond Tutu</blockquote>
+        <p>Bias for action. Do the smallest valuable thing, ship it, and learn from the feedback.</p>
+      </div>
+      <div class="card">
+        <h3>Authenticity</h3>
+        <blockquote>"I press toward the goal for the prize of the upward call of God in Christ Jesus." Philippians 3:14</blockquote>
+        <p>Be yourself. Keep actions congruent with these values, honor commitments, and build trust for the long term.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Certifications</h2>
+    <ul>
+      <li><a href="https://app.hubspot.com/academy/achievements/q27xgjl8/en/1/sarah-daily/revenue-operations">HubSpot Revenue Operations</a></li>
+      <li><a href="https://app.hubspot.com/academy/achievements/xk12rqp3/en/1/sarah-daily/hubspot-sales-hub-software">HubSpot Sales Hub Software</a></li>
+      <li><a href="https://app.hubspot.com/academy/achievements/nc20cgz9/en/1/sarah-daily/hubspot-marketing-hub-software">HubSpot Marketing Hub Software</a></li>
+      <li>Consultative Sales &amp; Service Training</li>
+    </ul>
+    <div class="button-row">
+      <a class="button" href="{{ '/contact' | relative_url }}">Get in touch</a>
+      <a class="button ghost" href="{{ site.social.linkedin }}">LinkedIn</a>
+    </div>
+  </div>
+</section>

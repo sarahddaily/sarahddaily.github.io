@@ -1,0 +1,94 @@
+---
+layout: default
+title: Consulting
+description: >-
+  Revenue operations consulting for B2B teams: advisory, audits, scoped
+  projects and fractional RevOps leadership on HubSpot.
+---
+<section class="page-hero">
+  <div class="container hero-grid">
+    <div>
+    <p class="eyebrow">Consulting</p>
+    <h1>Strategic, scalable RevOps, without hiring full-time.</h1>
+    <p class="lede">
+      I work as an independent consultant to HubSpot partner agencies on RevOps
+      and project and business operations, and take on a limited number of
+      direct engagements. From fast audits
+      to full go-to-market ownership, these are the ways I work with teams directly.
+    </p>
+    </div>
+    {% include photo.html name="sarah-daily-consulting" alt="Sarah Daily with arms crossed in a navy blazer" class="hero-photo" eager=true %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid-2">
+      <article class="card">
+        <h3>RevOps Advisory</h3>
+        <p>For companies with in-house execution resources who need expert RevOps strategy, guidance and ongoing support, without a full-time operational consultant. Senior-level advice across RevOps strategy and HubSpot and GTM tech stack optimization.</p>
+        <a class="more" href="{{ '/revops-advisory' | relative_url }}">Learn more →</a>
+      </article>
+      <article class="card">
+        <h3>RevOps Check-Up</h3>
+        <p>A one-time audit that may cover user roles and permissions, integrations, workflows and automations, processes, and anything else in the end-to-end customer journey, with recommendations tied to your strategy and goals.</p>
+        <a class="more" href="{{ '/revops-check-up' | relative_url }}">Learn more →</a>
+      </article>
+      <article class="card">
+        <h3>Project Consult</h3>
+        <p>A project with a clear scope, established timeline and specified deliverables, including stakeholders, success metrics, documentation and expectations, plus strategic recommendations along the way.</p>
+        <a class="more" href="{{ '/project-consult' | relative_url }}">Learn more →</a>
+      </article>
+      <article class="card">
+        <h3>RevOps-as-a-Service</h3>
+        <p>Partner with me as your RevOps leader to establish, own and optimize the customer-centric activities of your company: strategy, technical implementation, process improvement and ongoing support across sales, marketing and customer success.</p>
+        <a class="more" href="{{ '/revops-as-a-service' | relative_url }}">Learn more →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="industries">
+  <div class="container">
+    <h2>Industries</h2>
+    <p class="lede">Mostly B2B technology. Here are some of the teams I've worked with.</p>
+    <div class="grid-2 grid-roles">
+      {% for ind in site.data.industries %}
+      {% assign teams = site.data.clients | where: "industry", ind.id %}
+      {% if teams.size > 0 %}
+      <article class="card">
+        <h3>{{ ind.name }}</h3>
+        <p>{{ ind.blurb }}</p>
+        <ul class="client-logos">
+          {% for c in teams %}
+          {% assign logo_file = site.static_files | where: "path", c.logo | first %}
+          <li>{% if logo_file %}<img src="{{ c.logo | relative_url }}" alt="{{ c.name }}" loading="lazy">{% else %}<span>{{ c.name }}</span>{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container narrow">
+    <h2>Approach</h2>
+    <h3>Audit and strategy</h3>
+    <p>Auditing your current tech stack, processes and strategy against your business goals uncovers quick wins and long-term opportunities. Together we turn that into an optimization plan tailored to your needs.</p>
+    <h3>Process and documentation</h3>
+    <p>Reviewing current processes, workflows and documentation shows where to improve and align, so everyone works toward the same goals with clear, actionable documentation.</p>
+    <h3>Execution and optimization</h3>
+    <p>Once the plan is in place, we execute and keep optimizing through system integrations and process improvements, refining the strategy as your business evolves.</p>
+    <h3>Continuous partnership</h3>
+    <p>Success is built through ongoing communication: regular check-ins, transparency on progress, and quick responses to new needs.</p>
+
+    <h2>Mission and vision</h2>
+    <p><strong>Mission:</strong> Empower small business revenue leaders to adopt and maintain a buyer-centric go-to-market approach using revenue operations practices, by fostering alignment, optimizing systems, and surfacing revenue growth opportunities.</p>
+    <p><strong>Vision:</strong> Inspire people to delight their customers by default through world-class customer experiences and revenue operations practices that surface, drive and scale revenue growth.</p>
+    <p><a href="{{ '/case-studies' | relative_url }}">See case studies →</a></p>
+  </div>
+</section>
+
+{% include cta-book.html title="Ask for a quote" text="Tell me about your goals and stack, or book a free discovery call below." %}

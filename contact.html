@@ -1,0 +1,38 @@
+---
+layout: default
+title: Contact
+description: Get in touch with Sarah Daily about consulting, WhyUser, twoXdaily, speaking, or anything else.
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's talk.</h1>
+    <p class="lede">Whether it's a RevOps question, WhyUser, the stream, or something else, send a note and I'll get back to you.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid-2 split">
+      <div>
+        <h2>Send a message</h2>
+        <p>For consulting inquiries, it helps to include the tools supporting your revenue teams, the number and function of stakeholders in marketing, sales and customer success, the level of support and budget you have in mind, and which service interests you.</p>
+        {% include hubspot-form.html %}
+      </div>
+      <div>
+        <h2>Other ways to reach me</h2>
+        <ul class="plain-list">
+          <li><a href="mailto:{{ site.social.email }}">{{ site.social.email }}</a></li>
+          <li><a href="{{ site.social.linkedin }}">LinkedIn</a></li>
+          <li><a href="https://whyuser.com">WhyUser</a></li>
+          <li><a href="https://twoxdaily.com">twoXdaily</a></li>
+        </ul>
+        <h3>Located nearby?</h3>
+        <p>I'm in Broken Bow, Oklahoma. If you're within about 50 miles, I'm happy to meet in person.</p>
+        <h3>Prefer to book a call?</h3>
+        <p>Consulting discovery calls can be booked directly.</p>
+        <a class="button ghost" href="{{ site.hubspot.meetings_url }}">Book a discovery call</a>
+      </div>
+    </div>
+  </div>
+</section>

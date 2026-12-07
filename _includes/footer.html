@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="brand brand-footer" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/brand/sd-lockup-stacked-reverse.svg' | relative_url }}" alt="Sarah Daily" width="88" height="88"></a>
+      <p class="footer-tagline">Systems, strategy and a bias for action.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        <li><a href="{{ '/about' | relative_url }}">About</a></li>
+        <li><a href="{{ '/services' | relative_url }}">Consulting</a></li>
+        <li><a href="{{ '/case-studies' | relative_url }}">Case studies</a></li>
+        <li><a href="{{ '/contact' | relative_url }}">Contact</a></li>
+      </ul>
+      <ul class="footer-links footer-legal">
+        <li><a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a></li>
+        <li><a href="{{ '/cookies' | relative_url }}">Cookies</a></li>
+        <li><a href="{{ '/affiliate-disclaimer' | relative_url }}">Affiliate Disclaimer</a></li>
+      </ul>
+    </nav>
+    <ul class="footer-social">
+      <li><a href="{{ site.social.linkedin }}" rel="me">LinkedIn</a></li>
+      <li><a href="{{ site.social.github }}" rel="me">GitHub</a></li>
+      <li><a href="mailto:{{ site.social.email }}">Email</a></li>
+    </ul>
+  </div>
+  <div class="container footer-copy">© {{ site.time | date: "%Y" }} Sarah Daily</div>
+</footer>

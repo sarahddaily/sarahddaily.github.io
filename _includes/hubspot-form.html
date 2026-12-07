@@ -1,0 +1,17 @@
+{% comment %}
+  Embeds a HubSpot form. Usage: {% include hubspot-form.html form_id="..." %}
+  Defaults to the contact form in _config.yml. If you rebuild the form in
+  HubSpot's new form editor, replace this snippet with the code from
+  Marketing > Forms > Share > Embed code.
+{% endcomment %}
+{% assign hs_form_id = include.form_id | default: site.hubspot.contact_form_id %}
+<div class="hs-form-wrap" id="hs-form-{{ hs_form_id }}"></div>
+<script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
+<script>
+  hbspt.forms.create({
+    region: "{{ site.hubspot.region }}",
+    portalId: "{{ site.hubspot.portal_id }}",
+    formId: "{{ hs_form_id }}",
+    target: "#hs-form-{{ hs_form_id }}"
+  });
+</script>

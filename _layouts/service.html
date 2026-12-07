@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="container narrow">
+    <p class="eyebrow"><a href="{{ '/services' | relative_url }}">Services</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.lede }}</p>
+  </div>
+</section>
+<div class="container narrow prose">
+  <h2>Who it's for</h2>
+  {{ page.who | markdownify }}
+  <div class="grid-2 incl-excl">
+    <div class="card">
+      <h3>Includes</h3>
+      <ul class="checks">{% for i in page.includes %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+    <div class="card card-muted">
+      <h3>Excludes</h3>
+      <ul class="crosses">{% for i in page.excludes %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+  {% if page.addons %}
+  <h3>Add-ons</h3>
+  <ul>{% for i in page.addons %}<li>{{ i }}</li>{% endfor %}</ul>
+  {% endif %}
+  {% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}
+  <h2>How it works</h2>
+  <div class="steps">
+    {% for s in page.steps %}
+    <div class="step">
+      <span class="step-num">{{ forloop.index }}</span>
+      <h3>{{ s.title }}</h3>
+      <ul>{% for b in s.points %}<li>{{ b }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+  {{ content }}
+</div>
+{% include cta-book.html %}
