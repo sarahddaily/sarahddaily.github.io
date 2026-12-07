@@ -29,6 +29,13 @@ description: Get in touch with Sarah Daily about consulting, WhyUser, twoXdaily,
         </ul>
         <h3>Located nearby?</h3>
         <p>I'm in Broken Bow, Oklahoma. If you're within about 50 miles, I'm happy to meet in person.</p>
+        <figure class="place-photo">
+          <picture>
+            <source type="image/webp" srcset="{{ '/assets/img/sarah/broken-bow-sunset-640.webp' | relative_url }} 640w, {{ '/assets/img/sarah/broken-bow-sunset-1200.webp' | relative_url }} 1200w" sizes="(max-width: 820px) 90vw, 420px">
+            <img src="{{ '/assets/img/sarah/broken-bow-sunset-640.jpg' | relative_url }}" srcset="{{ '/assets/img/sarah/broken-bow-sunset-640.jpg' | relative_url }} 640w, {{ '/assets/img/sarah/broken-bow-sunset-1200.jpg' | relative_url }} 1200w" sizes="(max-width: 820px) 90vw, 420px" width="640" height="360" alt="Sunset over a pasture and pond in Broken Bow, Oklahoma" loading="lazy">
+          </picture>
+          <figcaption>Sunset in Broken Bow</figcaption>
+        </figure>
         <h3>Prefer to book a call?</h3>
         <p>Consulting discovery calls can be booked directly.</p>
         <a class="button ghost" href="{{ site.hubspot.meetings_url }}">Book a discovery call</a>

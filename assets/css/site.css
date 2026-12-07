@@ -179,3 +179,6 @@ h3 { font-size: var(--text-xl); margin: 1.4em 0 .4em; }
 .more-link { margin-top: var(--space-5); }
 .quotes .quote:first-child { grid-column: 1 / -1; }
 .quotes .quote:first-child blockquote { font-size: var(--text-lg); }
+.place-photo { margin: var(--space-3) 0 var(--space-5); }
+.place-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.place-photo figcaption { margin-top: var(--space-2); font-size: .875rem; color: var(--ink-muted); }
