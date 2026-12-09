@@ -35,7 +35,7 @@ description: >-
   <h2>What I do today</h2>
   {% for r in site.data.roles %}
   <h3>{{ r.title }} · {{ r.org }}</h3>
-  <p>{{ r.text }} {% if r.link %}<a href="{{ r.link | relative_url }}">{{ r.link_text }}</a>{% endif %}</p>
+  <p>{{ r.text }} {% if r.link %}<a href="{{ r.link | relative_url }}"{% if r.link contains "://" %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ r.link_text }}</a>{% endif %}</p>
   {% endfor %}
 
   <h2>How I work</h2>
@@ -99,16 +99,16 @@ description: >-
   <div class="container narrow">
     <h2>Certifications</h2>
     <ul>
-      <li><a href="https://app.hubspot.com/academy/achievements/q27xgjl8/en/1/sarah-daily/revenue-operations">HubSpot Revenue Operations</a></li>
-      <li><a href="https://app.hubspot.com/academy/achievements/xk12rqp3/en/1/sarah-daily/hubspot-sales-hub-software">HubSpot Sales Hub Software</a></li>
-      <li><a href="https://app.hubspot.com/academy/achievements/nc20cgz9/en/1/sarah-daily/hubspot-marketing-hub-software">HubSpot Marketing Hub Software</a></li>
+      <li><a href="https://app.hubspot.com/academy/achievements/q27xgjl8/en/1/sarah-daily/revenue-operations" target="_blank" rel="noopener noreferrer">HubSpot Revenue Operations</a></li>
+      <li><a href="https://app.hubspot.com/academy/achievements/xk12rqp3/en/1/sarah-daily/hubspot-sales-hub-software" target="_blank" rel="noopener noreferrer">HubSpot Sales Hub Software</a></li>
+      <li><a href="https://app.hubspot.com/academy/achievements/nc20cgz9/en/1/sarah-daily/hubspot-marketing-hub-software" target="_blank" rel="noopener noreferrer">HubSpot Marketing Hub Software</a></li>
       <li>Consultative Sales &amp; Service Training</li>
     </ul>
     <h2>Beyond work</h2>
-    <p>Off the clock I host <a href="https://twoxdaily.com">twoXdaily</a>, a live gaming show.</p>
+    <p>Off the clock I host <a href="https://twoxdaily.com" target="_blank" rel="noopener noreferrer">twoXdaily</a>, a live gaming show.</p>
     <div class="button-row">
       <a class="button" href="{{ '/contact' | relative_url }}">Get in touch</a>
-      <a class="button ghost" href="{{ site.social.linkedin }}">LinkedIn</a>
+      <a class="button ghost" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
   </div>
 </section>

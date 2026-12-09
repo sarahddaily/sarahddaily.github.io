@@ -311,7 +311,7 @@ Depending upon the state where you live, you may also have the following rights:
 
  To exercise these rights, you can contact us by visiting [https://sarahddaily.com/contact](https://sarahddaily.com/contact), by visiting [https://sarahddaily.com/contact](https://sarahddaily.com/contact), or by referring to the contact details at the bottom of this document.
 
-We will honor your opt-out preferences if you enact the [Global Privacy Control](https://globalprivacycontrol.org/) (GPC) opt-out signal on your browser.
+We will honor your opt-out preferences if you enact the [Global Privacy Control](https://globalprivacycontrol.org/){:target="_blank" rel="noopener noreferrer"} (GPC) opt-out signal on your browser.
 
   Under certain US state data protection laws, you can designate an authorized agent to make a request on your behalf. We may deny a request from an authorized agent that does not submit proof that they have been validly authorized to act on your behalf in accordance with applicable laws.
 
@@ -345,7 +345,7 @@ If you do not wish to provide the personal information necessary to fulfill thei
 
 At any time, you have the right to request access to or correction of your personal information. You can make such a request by contacting us by using the contact details provided in the section "HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?"
 
-  If you believe we are unlawfully processing your personal information, you have the right to submit a complaint about a breach of the Australian Privacy Principles to the [Office of the Australian Information Commissioner](https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us) and a breach of New Zealand's Privacy Principles to the [Office of New Zealand Privacy Commissioner](https://www.privacy.org.nz/your-rights/making-a-complaint/).
+  If you believe we are unlawfully processing your personal information, you have the right to submit a complaint about a breach of the Australian Privacy Principles to the [Office of the Australian Information Commissioner](https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us){:target="_blank" rel="noopener noreferrer"} and a breach of New Zealand's Privacy Principles to the [Office of New Zealand Privacy Commissioner](https://www.privacy.org.nz/your-rights/making-a-complaint/){:target="_blank" rel="noopener noreferrer"}.
 
 ### Republic of South Africa
 
@@ -353,7 +353,7 @@ At any time, you have the right to request access to or correction of your perso
 
 If you are unsatisfied with the manner in which we address any complaint with regard to our processing of personal information, you can contact the office of the regulator, the details of which are:
 
-[The Information Regulator (South Africa)](https://inforegulator.org.za/)
+[The Information Regulator (South Africa)](https://inforegulator.org.za/){:target="_blank" rel="noopener noreferrer"}
 
 General enquiries: [enquiries@inforegulator.org.za](mailto:enquiries@inforegulator.org.za)
 
