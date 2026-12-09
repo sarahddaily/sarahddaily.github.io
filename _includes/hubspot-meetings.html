@@ -5,4 +5,4 @@
 {% assign hs_meet = include.url | default: site.hubspot.meetings_url %}
 <div class="meetings-iframe-container" data-src="{{ hs_meet }}?embed=true"></div>
 <script type="text/javascript" src="https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js"></script>
-<p class="meetings-fallback">Calendar not loading? <a href="{{ hs_meet }}">Book directly on HubSpot</a>.</p>
+<p class="meetings-fallback">Calendar not loading? <a href="{{ hs_meet }}" target="_blank" rel="noopener noreferrer">Book directly on HubSpot</a>.</p>
