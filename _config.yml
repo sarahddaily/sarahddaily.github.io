@@ -7,14 +7,14 @@ baseurl: ""
 lang: en
 
 
-# HubSpot is the CRM. These IDs come from the existing HubSpot account.
+# HubSpot is the CRM. These IDs come from Sarah's HubSpot account.
 hubspot:
   portal_id: "22163015"
   region: "na1"
   contact_form_id: "f61ea663-9860-4f5c-9dc2-3b933d2a6f6d"
   meetings_url: "https://meetings.hubspot.com/sdaily"
 
-# Google Tag Manager container used on the old site. Leave blank to turn off.
+# Google Tag Manager container. Leave blank to turn off.
 gtm_id: "GTM-NCF4WGDN"
 
 social:

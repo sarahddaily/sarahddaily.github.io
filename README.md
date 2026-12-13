@@ -1,10 +1,12 @@
 # sarahddaily.com
 
-Personal website for Sarah Daily, served by GitHub Pages. It replaces the old HubSpot CMS site. HubSpot stays as the CRM: the tracking code, contact form and meetings scheduler are embedded on these pages, so visits, form fills and bookings still land in HubSpot.
+Source for [sarahddaily.com](https://sarahddaily.com), Sarah Daily's personal website. The site is live on GitHub Pages with a custom domain and HTTPS enforced; `www.sarahddaily.com` redirects to the apex domain.
 
-## How it's built
+HubSpot is the CRM behind the site. Its tracking code, contact form and meetings scheduler are embedded on these pages, so visits, form fills and bookings land in HubSpot.
 
-Jekyll, which GitHub Pages builds automatically on every push to `main`. There's nothing to install to publish.
+## Publishing changes
+
+The site is built with Jekyll, which GitHub Pages runs automatically on every push to `main`. Merge a change to `main` and it's live within a minute or two. There's nothing to install to publish.
 
 | To change | Edit |
 | --- | --- |
@@ -12,10 +14,11 @@ Jekyll, which GitHub Pages builds automatically on every push to `main`. There's
 | "What I'm working on" cards (home and About) | `_data/roles.yml` |
 | Testimonials | `_data/testimonials.yml` |
 | Case study list | `_data/case_studies.yml` |
+| Client logos | `_data/clients.yml` |
+| Industries section on Services | `_data/industries.yml` |
 | Colors and fonts | the `:root` block at the top of `assets/css/site.css` |
 | HubSpot portal, form and meeting link, GTM | `_config.yml` |
-
-Old HubSpot URLs keep working: `/about`, `/services`, `/contact`, the four service pages, the three case studies all have the same paths. The old blog URLs redirect to the home page.
+| Privacy and cookie policies | `privacy-policy.md`, `cookies.md` |
 
 ### HubSpot embeds
 
@@ -23,32 +26,24 @@ Old HubSpot URLs keep working: `/about`, `/services`, `/contact`, the four servi
 - **Contact form**: `{% include hubspot-form.html %}` embeds form `f61ea663-…`. Pass `form_id="…"` to embed a different form.
 - **Meetings scheduler**: `{% include hubspot-meetings.html %}` embeds `meetings.hubspot.com/sdaily`.
 
-In HubSpot, add `sarahddaily.com` under **Settings > Tracking & Analytics > Tracking Code > Advanced tracking** (or the domains list) if it isn't there already, so external-site traffic is attributed correctly.
+### URLs
+
+Pages that existed on the earlier HubSpot-hosted site keep their paths: `/about`, `/services`, `/contact`, the four service pages and the three case studies. The old blog URLs under `/blog/` redirect to the home page.
 
 ### Local preview (optional)
 
 ```sh
 bundle install
-bundle exec jekyll serve
+LANG=C.UTF-8 LC_ALL=C.UTF-8 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000.
+Then open http://localhost:4000. The locale variables avoid an encoding error in the theme's SCSS on some systems.
 
-## Launch checklist
+## Hosting and domain
 
-These are steps only Sarah can do, in this order:
+- **Pages source**: repo **Settings > Pages**, deploy from branch `main`, folder `/ (root)`.
+- **Custom domain**: `sarahddaily.com`, set in **Settings > Pages** and recorded in the `CNAME` file. Don't delete `CNAME`, or Pages drops the custom domain.
+- **DNS** is managed at SiteGround: four `A` records for `@` pointing to GitHub Pages (`185.199.108.153` to `185.199.111.153`) and a `CNAME` for `www` pointing to `sarahddaily.github.io`. The domain is verified in Sarah's GitHub account with a `_github-pages-challenge-sarahddaily` TXT record.
+- **HTTPS**: certificate issued by GitHub Pages, with **Enforce HTTPS** on. If the certificate ever gets stuck, removing and re-adding the custom domain in **Settings > Pages** triggers a fresh request.
 
-1. **Turn on Pages.** Repo **Settings > Pages**: Source "Deploy from a branch", branch `main`, folder `/ (root)`. Pages on a private repo needs a paid GitHub plan; on a free plan, make the repo public first (**Settings > General > Danger Zone > Change visibility**).
-2. **Check the preview** at `https://sarahddaily.github.io/` once the first build finishes.
-3. **Verify the domain with GitHub** (recommended, prevents takeovers): profile **Settings > Pages > Add a domain**, then add the TXT record GitHub shows at your DNS provider.
-4. **Paste the legal pages.** `privacy-policy.md` and `cookies.md` are placeholders. Copy the current text from the live site before cutover.
-5. **Switch DNS** at the registrar or DNS host for `sarahddaily.com`:
-   - Remove the HubSpot records for the apex and `www` (usually a CNAME to `…hs-sites.com` or HubSpot A records).
-   - Add four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - Optional `AAAA` records for `@`: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-   - `CNAME` for `www` pointing to `sarahddaily.github.io`
-6. **Connect the domain in the repo.** **Settings > Pages > Custom domain**: `sarahddaily.com` (GitHub commits a `CNAME` file for you). This is left out until DNS is ready so the github.io preview keeps working. Once the certificate is issued, tick **Enforce HTTPS**.
-7. **Disconnect the domain in HubSpot.** **Settings > Content > Domains & URLs**: remove or unpublish `sarahddaily.com` so HubSpot stops serving it. Keep the HubSpot account; forms, meetings and tracking keep working.
-8. **Test after DNS propagates** (minutes to a few hours): submit the contact form and book a test meeting, and confirm both show up in HubSpot.
-
-Sources: [GitHub Pages custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+See GitHub's guide to [managing a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
